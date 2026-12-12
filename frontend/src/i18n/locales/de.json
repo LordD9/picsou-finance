@@ -3734,6 +3734,7 @@
       "category": "Category",
       "noCategory": "No category",
       "formHint": "Manually add a recurring payment.",
+      "amountHint": "Ausgaben als negative und Einnahmen als positive Beträge eingeben.",
       "variable": "Variable amount",
       "autoConfirmedConfident": "Automatisch bestätigt · {{percent}} Sicherheit",
       "priceFromTo": "{{from}} → {{to}}",
